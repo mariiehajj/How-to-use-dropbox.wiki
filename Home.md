@@ -104,3 +104,13 @@ You can manually upload files, photos and videos to your Dropbox account using t
 [Find instructions for your specific device](https://help.dropbox.com/installs-integrations/sync-uploads/upload-mobile) [(Android,](https://help.dropbox.com/installs-integrations/sync-uploads/upload-mobile)[ iPad, iPhone, Windows Mobile and Windows Tablet)](https://help.dropbox.com/installs-integrations/sync-uploads/upload-mobile)
 
 [How to upload other types of files or files from your device’s storage and external SD card](https://help.dropbox.com/installs-integrations/sync-uploads/upload-mobile)
+
+
+
+**Youtube Video: how to use Dropbox**:
+
+<div align="left">
+     <a href="https://www.youtube.com/watch?v=IMovaeOmk0Q">
+        <img src="https://img.youtube.com/vi/IMovaeOmk0Q/0.jpg" style="width:100%;">
+     </a>
+</div>
