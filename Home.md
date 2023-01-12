@@ -1,3 +1,6 @@
+![dropbox](https://github.com/mariiehajj/How-to-use-dropbox/blob/main/R.png)
+
+
 # How to use Dropbox- a guide to your account
 Dropbox is a home for all your work. You can store and share files, collaborate on projects, and bring the best ideas to life-whether you're working alone or with colleagues and clients. 
 
